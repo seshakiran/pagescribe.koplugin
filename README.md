@@ -1,3 +1,5 @@
+[Current release notes and update guidance](RELEASE_NOTES.md)
+
 # PageScribe for KOReader
 
 Write on your books with a pen while keeping KOReader’s native finger text selection. PageScribe is a standalone KOReader plugin: handwriting requires no dictionary, audio pack, account or companion plugin.
