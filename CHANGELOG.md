@@ -1,3 +1,13 @@
+# Changelog
+
+<!-- plugin-release-0a5ef8149596591c7b07 -->
+## PageScribe 0.12.2
+
+Marketplace discovery and version tracking have improved. The previous gesture fix keeps bookmark actions accessible when the handwriting toolbar is visible.
+
+[Release details](RELEASE_NOTES.md)
+<!-- /plugin-release-0a5ef8149596591c7b07 -->
+
 ## 0.12.1 — restore reader gesture actions
 
 - Keep KOReader's dispatched reader actions reachable while the floating toolbar is visible, including the top-right bookmark gesture.

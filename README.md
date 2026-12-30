@@ -1,4 +1,10 @@
-[Current release notes and update guidance](RELEASE_NOTES.md)
+<!-- plugin-news -->
+## What’s new in PageScribe 0.12.2
+
+Marketplace discovery and version tracking have improved. The previous gesture fix keeps bookmark actions accessible when the handwriting toolbar is visible.
+
+[Changelog](CHANGELOG.md) · [Release details](RELEASE_NOTES.md) · [Setup and update notes](RELEASE_NOTES.md)
+<!-- /plugin-news -->
 
 # PageScribe for KOReader
 
